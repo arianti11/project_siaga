@@ -15,7 +15,8 @@ val daftarKondisi = listOf(
                 "4. Setelah sadar, bantu korban duduk perlahan.",
         "Hubungi bantuan jika korban tidak sadar dalam sekitar 1 menit, tidak bernapas normal (mulai RJP bila kamu terlatih), atau terluka saat jatuh.",
         "ACEP (American College of Emergency Physicians)",
-        "https://emergencyphysicians.org/article/know-when-to-go/fainting"
+        "https://emergencyphysicians.org/article/know-when-to-go/fainting",
+        kategori = "Kesadaran dan Napas"
     ),
     KondisiModel(
         "Luka / Pendarahan",
@@ -51,7 +52,8 @@ val daftarKondisi = listOf(
                 "4. Jika korban tidak sadar, hubungi bantuan darurat dan lakukan RJP bila kamu terlatih.",
         "Langkah ini untuk dewasa dan anak di atas 1 tahun. Penanganan bayi di bawah 1 tahun serta ibu hamil atau orang obesitas berbeda, segera hubungi bantuan.",
         "Kemenkes RI",
-        "https://keslan.kemkes.go.id/view_artikel/3115/tersedak-simak-cara-mengatasinya"
+        "https://keslan.kemkes.go.id/view_artikel/3115/tersedak-simak-cara-mengatasinya",
+        kategori = "Kesadaran dan Napas"
     ),
     KondisiModel(
         "Keseleo",

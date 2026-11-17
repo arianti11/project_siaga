@@ -7,5 +7,6 @@ data class KondisiModel(
     val langkah: String,
     val bantuan: String,
     val sumber: String,
-    val url: String
+    val url: String,
+    val kategori: String = "Cedera"
 )

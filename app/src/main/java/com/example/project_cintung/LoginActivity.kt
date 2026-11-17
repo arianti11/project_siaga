@@ -22,7 +22,7 @@ class LoginActivity : AppCompatActivity() {
 
         ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, windowInsets ->
             val insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(insets.left, insets.top, insets.right, insets.bottom)
+            v.setPadding(insets.left, 0, insets.right, insets.bottom)
             WindowInsetsCompat.CONSUMED
         }
 
@@ -30,7 +30,7 @@ class LoginActivity : AppCompatActivity() {
             val user = binding.etUsername.text.toString().trim()
             val pass = binding.etPassword.text.toString().trim()
 
-            if (user == "admin" && pass == "cinta123") {
+            if (user == "Cinta" && pass == "cinta123") {
                 val sharedPref = getSharedPreferences("user_pref", MODE_PRIVATE)
                 val editor = sharedPref.edit()
                 editor.putBoolean("isLogin", true)

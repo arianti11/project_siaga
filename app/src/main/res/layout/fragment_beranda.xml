@@ -64,16 +64,34 @@
             android:textSize="15sp" />
     </androidx.cardview.widget.CardView>
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginStart="24dp"
         android:layout_marginTop="20dp"
+        android:layout_marginEnd="24dp"
         android:layout_marginBottom="8dp"
-        android:fontFamily="@font/poppins_semibold"
-        android:text="Pilih Kondisi"
-        android:textColor="@color/fast_rescue_text"
-        android:textSize="16sp" />
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Pilih Kondisi"
+            android:textColor="@color/fast_rescue_text"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvLihatPustaka"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Lihat Pustaka"
+            android:textColor="@color/fast_rescue_red"
+            android:textSize="14sp" />
+    </LinearLayout>
 
     <GridView
         android:id="@+id/gridKondisi"

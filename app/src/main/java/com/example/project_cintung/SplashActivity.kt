@@ -23,11 +23,14 @@ class SplashActivity : AppCompatActivity() {
 
             val sharedPref = getSharedPreferences("user_pref", MODE_PRIVATE)
             val isLogin = sharedPref.getBoolean("isLogin", false)
+            val isTutorialSelesai = sharedPref.getBoolean("isTutorialSelesai", false)
 
             if (isLogin) {
                 startActivity(Intent(this@SplashActivity, MainActivity::class.java))
-            } else {
+            } else if (isTutorialSelesai) {
                 startActivity(Intent(this@SplashActivity, LoginActivity::class.java))
+            } else {
+                startActivity(Intent(this@SplashActivity, PengenalanActivity::class.java))
             }
             finish()
         }

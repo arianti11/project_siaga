@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF1CC"
+    tools:context=".TabTipsFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Tips Singkat Pertolongan Pertama"
+            android:textColor="#212121"
+            android:textSize="20sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:lineSpacingExtra="6dp"
+            android:text="1. Pastikan area sekitar aman bagi kamu dan korban.\n2. Tetap tenang, lalu periksa kondisi korban.\n3. Hubungi bantuan darurat jika kondisi berat atau korban tidak sadar.\n4. Aplikasi ini hanya panduan awal dan bukan pengganti tenaga medis."
+            android:textColor="#212121"
+            android:textSize="15sp" />
+    </LinearLayout>
+</FrameLayout>

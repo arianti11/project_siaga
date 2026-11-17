@@ -1,6 +1,7 @@
 package com.example.project_cintung
 
 import android.content.Context
+import android.content.Intent
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
@@ -45,6 +46,10 @@ class BerandaFragment : Fragment() {
 
         binding.btnDarurat.setOnClickListener {
             pindahTab(R.id.bantuan)
+        }
+
+        binding.tvLihatPustaka.setOnClickListener {
+            startActivity(Intent(requireContext(), PustakaActivity::class.java))
         }
     }
 

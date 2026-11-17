@@ -20,7 +20,7 @@
         android:layout_height="wrap_content"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:padding="32dp">
+        android:padding="24dp">
 
         <ImageView
             android:layout_width="96dp"
@@ -46,21 +46,60 @@
             android:textColor="@color/fast_rescue_gray"
             android:textSize="14sp" />
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnTentang"
+        <TextView
             android:layout_width="match_parent"
-            android:layout_height="52dp"
-            android:layout_marginTop="32dp"
-            android:text="Tentang FAST Rescue"
-            app:backgroundTint="@color/fast_rescue_red"
-            app:cornerRadius="12dp" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Menu Pintasan"
+            android:textColor="@color/fast_rescue_text"
+            android:textSize="16sp" />
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/gridMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:columnCount="3"
+            app:useDefaultMargins="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTentang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tentang"
+                android:textSize="12sp"
+                app:backgroundTint="@color/fast_rescue_red"
+                app:layout_columnWeight="1"
+                app:layout_gravity="fill_horizontal" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReferensi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sumber"
+                android:textSize="12sp"
+                app:backgroundTint="@color/fast_rescue_red"
+                app:layout_columnWeight="1"
+                app:layout_gravity="fill_horizontal" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTutorial"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tutorial"
+                android:textSize="12sp"
+                app:backgroundTint="@color/fast_rescue_red"
+                app:layout_columnWeight="1"
+                app:layout_gravity="fill_horizontal" />
+        </androidx.gridlayout.widget.GridLayout>
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLogout"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
             android:layout_height="52dp"
-            android:layout_marginTop="32dp"
+            android:layout_marginTop="24dp"
             android:text="Logout"
             android:textColor="@color/fast_rescue_red"
             app:cornerRadius="12dp"
