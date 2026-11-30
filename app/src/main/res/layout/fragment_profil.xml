@@ -60,7 +60,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            app:columnCount="3"
+            app:columnCount="2"
             app:useDefaultMargins="true">
 
             <com.google.android.material.button.MaterialButton
@@ -88,6 +88,16 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Tutorial"
+                android:textSize="12sp"
+                app:backgroundTint="@color/fast_rescue_red"
+                app:layout_columnWeight="1"
+                app:layout_gravity="fill_horizontal" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFavorit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Favorit"
                 android:textSize="12sp"
                 app:backgroundTint="@color/fast_rescue_red"
                 app:layout_columnWeight="1"

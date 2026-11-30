@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    id("com.google.devtools.ksp") version "2.3.4"
 }
 
 android {
@@ -35,6 +36,11 @@ android {
 }
 
 dependencies {
+    // Room Database
+    implementation("androidx.room:room-runtime:2.8.4")
+    implementation("androidx.room:room-ktx:2.8.4")
+    ksp("androidx.room:room-compiler:2.8.4")
+    implementation("androidx.recyclerview:recyclerview:1.4.0")
     implementation("androidx.gridlayout:gridlayout:1.0.0") // GridLayout
     implementation("androidx.viewpager2:viewpager2:1.1.0") // ViewPager2
     implementation("com.tbuonomo:dotsindicator:5.1.0") // DotsIndicator

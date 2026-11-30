@@ -58,6 +58,13 @@ class ProfilFragment : Fragment() {
             startActivity(intentTutorial)
         }
 
+
+        binding.btnFavorit.setOnClickListener {
+            startActivity(
+                Intent(requireContext(), FavoritActivity::class.java)
+            )
+        }
+
         binding.btnLogout.setOnClickListener {
             AlertDialog.Builder(requireContext())
                 .setTitle("Logout")

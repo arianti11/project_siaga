@@ -143,6 +143,18 @@
                 app:strokeColor="@color/fast_rescue_red" />
 
             <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFavorit"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:text="Simpan ke Favorit"
+                android:textColor="@color/fast_rescue_red"
+                app:backgroundTint="@android:color/white"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/fast_rescue_red"
+                app:strokeWidth="1dp" />
+
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnBantuan"
                 android:layout_width="match_parent"
                 android:layout_height="52dp"

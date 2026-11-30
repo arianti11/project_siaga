@@ -83,8 +83,16 @@ val daftarKondisi = listOf(
     )
 )
 
+
 fun bukaPanduan(context: Context, kondisi: KondisiModel) {
     val intent = Intent(context, PanduanActivity::class.java)
+
+    val nomor = daftarKondisi.indexOf(kondisi) + 1
+    val kondisiId = "K%03d".format(nomor)
+
+    intent.putExtra("EXTRA_ID", kondisiId)
+    intent.putExtra("EXTRA_KATEGORI", kondisi.kategori)
+
     intent.putExtra("EXTRA_NAMA", kondisi.nama)
     intent.putExtra("EXTRA_RINGKASAN", kondisi.ringkasan)
     intent.putExtra("EXTRA_LANGKAH", kondisi.langkah)
@@ -92,6 +100,7 @@ fun bukaPanduan(context: Context, kondisi: KondisiModel) {
     intent.putExtra("EXTRA_SUMBER", kondisi.sumber)
     intent.putExtra("EXTRA_URL", kondisi.url)
     intent.putExtra("EXTRA_ICON", kondisi.iconRes)
-    intent.putExtra("EXTRA_NOMOR", daftarKondisi.indexOf(kondisi) + 1)
+    intent.putExtra("EXTRA_NOMOR", nomor)
+
     context.startActivity(intent)
 }
